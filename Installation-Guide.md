@@ -13,7 +13,7 @@ ANE is offered in two editions. Both contain exactly the same application — th
 2. Download the **Portable** or the **Installer** edition.
 3. Save the file somewhere easy to find, such as your *Downloads* folder.
 
-> Some releases are packaged in a compressed archive. If so, you may need a tool such as **[7-Zip](https://www.7-zip.org/)** or **WinRAR** to extract it first.
+> Releases are packaged in a compressed archive. You may need a tool such as **[7-Zip](https://www.7-zip.org/)** or **[WinRAR](https://www.win-rar.com/download.html?&L=0)** to extract it first.
 
 ## Running the Portable edition
 
