@@ -40,7 +40,7 @@ To continue:
 1. Click **More info**.
 2. Click **Run anyway**.
 
-If you prefer extra reassurance, scan the downloaded file with your antivirus first, or verify you downloaded it from the official [Releases page](https://github.com/avarwand/ANE/releases).
+If you prefer extra reassurance, scan the downloaded file with your antivirus first, or verify you downloaded it from the official [Releases page](https://github.com/avarwand/ANE/releases/tag/ane).
 
 ## Updating
 

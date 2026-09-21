@@ -9,7 +9,7 @@ ANE comes in two editions, both contain the same application, so pick whichever 
 - **Portable**: a single program you run directly. Nothing is installed. Great for a USB drive or a quick try.
 - **Installer**: a standard setup that adds shortcuts and an entry in *Apps & features* for easy removal later.
 
-Download either edition from the **[Releases page](https://github.com/avarwand/ANE/releases)**. For full details, including the SmartScreen notice you may see the first time, read the **[[Installation Guide]]**.
+Download either edition from the **[Releases page](https://github.com/avarwand/ANE/releases/tag/ane)**. For full details, including the SmartScreen notice you may see the first time, read the **[[Installation Guide]]**.
 
 ## 2. Open ANE
 

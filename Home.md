@@ -10,6 +10,14 @@ _No command line · No risk · Full control_
 
 ---
 
+## 🎬 Demo & Tutorial:
+The **Presentation** , a **Tutorial** of the tool and
+the **`Password`** for the downloaded file can be found in the following video:
+
+[ANE Tutorial](https://www.youtube.com/watch?v=NZRa0FDwxQw&t=79s)
+
+---
+
 Welcome to the official **ANE Wiki**. This is the complete documentation for Avarwand Name Editor: what it does, how to use it, and answers to common questions.
 
 If you are new here, start with **[[Getting Started]]**. If you are looking for something specific, use the sidebar on the right, or jump straight to a section below.
