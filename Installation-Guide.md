@@ -9,7 +9,7 @@ ANE is offered in two editions. Both contain exactly the same application — th
 
 ## Downloading
 
-1. Go to the **[Releases page](https://github.com/avarwand/ANE/releases)**.
+1. Go to the **[Release page](https://github.com/avarwand/ANE/releases/tag/ane)**.
 2. Download the **Portable** or the **Installer** edition.
 3. Save the file somewhere easy to find, such as your *Downloads* folder.
 
