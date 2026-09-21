@@ -8,7 +8,7 @@ ANE is designed to be safe, but it does change files and folders directly on you
 
 Renaming only changes names. File **contents, dates, and other metadata are fully preserved**. ANE never deletes anything during a rename.
 
-## Every bulk action confirms first
+## Every bulk action confirms first 
 
 Rename, copy, move, delete, and generate all show what will happen and **ask for confirmation** before proceeding. You can also **Preview** first, and **Stop** a running job at any time.
 

@@ -4,7 +4,7 @@ The Batch Data Generator creates files or folders in bulk. It is useful for test
 
 ## Output type
 
-At the top, choose what to create:
+At the top, choose what to create: 
 
 - **Dummy Files**: files of a defined size.
 - **Folders**: empty folders. (Size and allocation options do not apply here.)

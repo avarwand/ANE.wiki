@@ -29,7 +29,7 @@ Everything is fully graphical, no scripting, no command line, no technical knowl
 
 | I want to… | Go to |
 |---|---|
-| Install ANE and open it for the first time | **[[Getting Started]]** |
+| Install ANE and open it for the first time | **[[Getting Started]]** | 
 | Learn the renaming workflow step by step | **[[Batch Renaming]]** |
 | Find files and act on them | **[[Live Search]]** |
 | Gather scattered files into one folder | **[[Selection File Edit]]** |

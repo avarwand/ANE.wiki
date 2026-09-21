@@ -11,7 +11,7 @@ Yes. ANE is **freeware**, no ads and no locked features. See the **[[License]]**
 
 ## Which Windows versions are supported?
 Windows 10 and Windows 11 (64-bit). It may run on older versions, but they are not officially supported.
-
+ 
 ## Do I need to install anything else?
 No. ANE has **no external dependencies**. You may need a tool like 7-Zip only to extract a compressed download.
 

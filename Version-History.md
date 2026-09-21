@@ -11,7 +11,7 @@ A summary of what changed in each release of ANE. For downloads, see the **[Rele
   - a mirror mode that places a twin next to every existing file;
   - a free-space check before fully-allocated runs, and a clean stop if a drive fills up.
 - **[[Live Search]]:** added an **"Only hidden files"** filter, a grey search-box hint (type `.` to list everything), and **Delete-key** support for sending results to the Recycle Bin.
-- **[[Selection File Edit]]:** the **Levels** field now defaults to `1` (current folder only).
+- **[[Selection File Edit]]:** the **Levels** field now defaults to `1` (current folder only). 
 - Interface polish: dark scrollbars, dark tab headers, and a focus frame on the tool windows.
 
 ## Version 1.9

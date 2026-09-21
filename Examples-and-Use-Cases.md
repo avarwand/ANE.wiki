@@ -17,7 +17,7 @@ Practical, step-by-step scenarios that show how ANE's tools work together.
 
 1. Operation: **Add** · Position: **End** · Text: `_v2`
 2. Target type: **Files only** · Format: `.txt`
-3. Click **Rename**.
+3. Click **Rename**. 
 
 ## 3. Replace spaces with underscores
 

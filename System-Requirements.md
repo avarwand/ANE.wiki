@@ -14,7 +14,7 @@ ANE is a Windows application designed to be light and self-contained.
 
 > ANE is designed and tested for Windows 10 and Windows 11. It may run on older versions, but they are not officially supported.
 
-## A note on disk space when generating files
+## A note on disk space when generating files 
 
 The **[[Batch Data Generator]]** can create files that really occupy space (*Fully Allocated*) or that only report a size while using almost none (*Sparse*). ANE checks free space before a fully-allocated run and warns you if it would not fit. See **[[Warnings and Safety]]** for details.
 

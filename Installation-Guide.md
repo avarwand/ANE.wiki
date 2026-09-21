@@ -24,7 +24,7 @@ ANE is offered in two editions. Both contain exactly the same application, the o
 You can move the portable file anywhere, including onto a USB stick, and run it on any supported Windows PC.
 
 ## Running the Installer
-
+ 
 1. Double-click the setup file.
 2. Follow the on-screen steps, choosing an installation folder if prompted.
 3. When finished, launch ANE from the **Start menu** or the **desktop shortcut**.

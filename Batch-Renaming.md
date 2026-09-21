@@ -2,7 +2,7 @@
 
 Batch renaming is the heart of ANE. It lets you change the names of many files and folders at once, with full control and a safe preview.
 
-## The workflow
+## The workflow 
 
 1. **Select a target folder**: click Browse (or paste a path).
 2. **Choose an operation**: Add, Remove, or Replace.

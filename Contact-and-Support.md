@@ -13,7 +13,7 @@ For support, feature requests, bug reports, or general questions, use any of the
 
 To help us fix issues quickly, please include:
 
-- The **version of ANE** you are using (see **[[Version History]]**).
+- The **version of ANE** you are using (see **[[Version History]]**). 
 - Your **Windows version** (10 or 11).
 - The **operation** you were performing when the problem happened.
 - The exact **error message**, if any.

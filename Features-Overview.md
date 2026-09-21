@@ -14,7 +14,7 @@ A standalone window that searches any folder for files, folders, or both, in the
 
 ### Selection File Edit
 Collect files scattered across many subfolders into one destination, flattened, structure-only, or both, with a name-conflict list shown before anything happens.
-→ **[[Selection File Edit]]**
+→ **[[Selection File Edit]]** 
 
 ### Batch Data Generator
 Create dummy files of any size, or empty folders, in bulk, with name patterns, date sequences, and a choice of sparse or fully-allocated files.

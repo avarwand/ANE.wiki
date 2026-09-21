@@ -24,7 +24,7 @@ When ANE opens you will see a single dark window divided into a few clear zones:
 - A **results grid** that logs what ANE did.
 - A **status bar** with a progress bar at the bottom.
 
-## 3. Your first rename
+## 3. Your first rename 
 
 Let's add the word `Holiday_` to the beginning of some photo names.
 

@@ -11,7 +11,7 @@ Common issues and how to resolve them. If your problem is not here, see the **[[
 ## SmartScreen blocks the application
 
 Click **More info**, then **Run anyway**. The notice appears because ANE is independent freeware without a paid code-signing certificate, it is not a sign that the file is harmful. Full details in the **[[Installation Guide]]**.
-
+ 
 ## The Rename button does nothing
 
 Make sure a **valid target path** is set and the **text field is not empty**. If both look right, check that your filters are not excluding every item.

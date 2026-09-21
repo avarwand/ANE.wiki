@@ -25,7 +25,7 @@ The `FORMAT` part uses standard date/time letters. Some useful pieces:
 | `dd` | Day, two digits | `07` |
 | `MM` | Month, two digits | `09` |
 | `MMMM` | Month name | `September` |
-| `yyyy` | Full year | `2026` |
+| `yyyy` | Full year | `2026` | 
 | `HH` | Hour, 24-hour | `14` |
 | `mm` | Minute | `30` |
 | `ss` | Second | `05` |

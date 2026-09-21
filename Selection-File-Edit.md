@@ -7,7 +7,7 @@ A classic use: you have one parent folder with dozens of subfolders, each holdin
 ## The workflow
 
 1. **Choose the source (parent) folder** and a **destination folder**. Paths can be pasted directly.
-2. **Choose Copy or Move.**
+2. **Choose Copy or Move.** 
 3. **Choose what to transfer** (see below).
 4. **Set the Levels** (see below).
 5. **Optionally filter by a word** so only matching items are included.
@@ -26,7 +26,7 @@ A classic use: you have one parent folder with dozens of subfolders, each holdin
 
 The **Levels** field controls how deep the collection reaches:
 
-| Value | Meaning |
+| Value | Meaning | 
 |---|---|
 | **1** | Only items directly in the source folder *(default)*. |
 | **0** | All levels, down to the deepest subfolder. |

@@ -32,7 +32,7 @@ With one or more rows selected:
 | **Move to…** | Moves the selected items to a folder you choose. Originals are removed. |
 | **Delete (Recycle)** | Sends the selected items to the Recycle Bin after a confirmation. You can also press the **Delete key**. Progress is shown, the deletion can be stopped, and protected or locked items can be retried with administrator privileges. |
 
-## Exporting
+## Exporting 
 
 Save the current results to a CSV file for your records with the export option in the Live Search window.
 
