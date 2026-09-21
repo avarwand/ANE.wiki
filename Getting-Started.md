@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started 
 
 This page takes you from downloading ANE to your first successful rename in a few minutes.
 
