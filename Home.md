@@ -43,7 +43,7 @@ Everything is fully graphical, no scripting, no command line, no technical knowl
 - **Preview-safe:** every bulk action shows you what will happen and asks for confirmation first.
 - **Fast:** operations run in the background, so the window never freezes, and can be stopped at any time.
 - **Non-destructive:** renaming never changes file contents, and deletions go to the Recycle Bin.
-- **Free:** ANE is freeware — no ads, no locked features. See **[[License]]**.
+- **Free:** ANE is freeware, no ads, no locked features. See **[License](https://github.com/avarwand/ANE/blob/master/LICENSE.md)**.
 
 ## System at a glance
 
