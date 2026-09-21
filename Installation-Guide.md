@@ -1,6 +1,6 @@
 # Installation Guide
 
-ANE is offered in two editions. Both contain exactly the same application — the only difference is how they are delivered.
+ANE is offered in two editions. Both contain exactly the same application, the only difference is how they are delivered.
 
 | Edition | Description | Best for |
 |---|---|---|
@@ -19,7 +19,7 @@ ANE is offered in two editions. Both contain exactly the same application — th
 
 1. Extract the download if it is in an archive.
 2. Double-click the ANE program file.
-3. ANE opens immediately — there is nothing to install.
+3. ANE opens immediately, there is nothing to install.
 
 You can move the portable file anywhere, including onto a USB stick, and run it on any supported Windows PC.
 
@@ -33,7 +33,7 @@ To remove ANE later, open **Settings → Apps → Installed apps** (or *Apps & f
 
 ## The SmartScreen notice
 
-Because ANE is distributed as freeware without a paid commercial code-signing certificate, Windows may show a blue **"Windows protected your PC"** SmartScreen message the first time you run it. This is a standard notice for independent software — it does not mean the file is harmful.
+Because ANE is distributed as freeware without a paid commercial code-signing certificate, Windows may show a blue **"Windows protected your PC"** SmartScreen message the first time you run it. This is a standard notice for independent software, it does not mean the file is harmful.
 
 To continue:
 
@@ -47,7 +47,7 @@ If you prefer extra reassurance, scan the downloaded file with your antivirus fi
 To update, simply download the newer edition from the Releases page.
 
 - **Portable:** replace your old program file with the new one.
-- **Installer:** run the new setup — it will update the existing installation.
+- **Installer:** run the new setup, it will update the existing installation.
 
 Your settings are chosen per session, so there is nothing special to migrate.
 

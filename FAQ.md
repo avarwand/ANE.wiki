@@ -4,10 +4,10 @@
 No. ANE only changes the **names** of items. File contents, dates, and other metadata are fully preserved.
 
 ## Can I undo a rename?
-There is no built-in undo. Always use **Preview** first, and keep a backup for large jobs. You can also reverse a rename manually — for example, replace the new prefix with the old one.
+There is no built-in undo. Always use **Preview** first, and keep a backup for large jobs. You can also reverse a rename manually, for example, replace the new prefix with the old one.
 
 ## Is ANE free?
-Yes. ANE is **freeware** — no ads and no locked features. See the **[[License]]** for the full terms.
+Yes. ANE is **freeware**, no ads and no locked features. See the **[[License]]** for the full terms.
 
 ## Which Windows versions are supported?
 Windows 10 and Windows 11 (64-bit). It may run on older versions, but they are not officially supported.
@@ -36,14 +36,14 @@ Yes. Both the rename results grid and Live Search results can be exported to **C
 ## What is the difference between Sparse and Fully Allocated files?
 **Sparse** files report a size but use almost no real disk space and are created instantly. **Fully Allocated** files actually write the data and use the full space. See the **[[Batch Data Generator]]**.
 
-## What does `{word:red|blue|green}` do — I only get a few items?
+## What does `{word:red|blue|green}` do I only get a few items?
 It **cycles** through the words, one per item (`red`, `blue`, `green`, `red`, …). Because identical names get a numeric suffix, combine it with a counter such as `{n:000}` for clean results. See the **[[Name Patterns Reference]]**.
 
 ## In Selection File Edit, what does "Levels" mean?
 `1` = only items directly in the source folder (the default); `0` = all levels down to the deepest subfolder; `2`, `3`, … = that many levels deep. See **[[Selection File Edit]]**.
 
 ## Is it safe to fill a disk with the Batch Data Generator?
-ANE checks free space before a fully-allocated run and warns you if it would not fit, and it stops cleanly if a drive fills up. Only generate data on drives that are yours to use — see **[[Warnings and Safety]]**.
+ANE checks free space before a fully-allocated run and warns you if it would not fit, and it stops cleanly if a drive fills up. Only generate data on drives that are yours to use, see **[[Warnings and Safety]]**.
 
 ## How do I report a bug or request a feature?
 See **[[Contact and Support]]**. Please include your ANE version, your Windows version, what you were doing, and any error message.

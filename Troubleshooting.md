@@ -10,7 +10,7 @@ Common issues and how to resolve them. If your problem is not here, see the **[[
 
 ## SmartScreen blocks the application
 
-Click **More info**, then **Run anyway**. The notice appears because ANE is independent freeware without a paid code-signing certificate — it is not a sign that the file is harmful. Full details in the **[[Installation Guide]]**.
+Click **More info**, then **Run anyway**. The notice appears because ANE is independent freeware without a paid code-signing certificate, it is not a sign that the file is harmful. Full details in the **[[Installation Guide]]**.
 
 ## The Rename button does nothing
 
@@ -22,8 +22,8 @@ Your criteria do not match anything in the selected folder. Re-check the operati
 
 ## Rename fails with "Access Denied"
 
-- The file may be **open in another application** — close it and try again.
-- The file may be **protected** — accept ANE's offer to retry with administrator privileges.
+- The file may be **open in another application**, close it and try again.
+- The file may be **protected**, accept ANE's offer to retry with administrator privileges.
 
 ## A locked file will not delete in Live Search
 
@@ -42,7 +42,7 @@ ANE warns you before a fully-allocated run that would not fit. Choose a **smalle
 Check your pattern against the **[[Name Patterns Reference]]**. Two common surprises:
 
 - `{word:a|b|c}` **cycles** through the words rather than making just three items.
-- `{date}` alone uses **today's** date for every item — turn on **Date sequence** to count up one item per date.
+- `{date}` alone uses **today's** date for every item, turn on **Date sequence** to count up one item per date.
 
 ## The results grid looks empty after a run
 

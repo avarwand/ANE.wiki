@@ -52,7 +52,7 @@ Practical, step-by-step scenarios that show how ANE's tools work together.
 1. Open **[[Selection File Edit]]**.
 2. Source: the original tree · Destination: where the template should go.
 3. Choose **Copy** · **Folders only** · Levels: `0`.
-4. **Start** — you get the structure with no files inside.
+4. **Start**: you get the structure with no files inside.
 
 ## 7. Create test files for a benchmark
 
@@ -79,7 +79,7 @@ Practical, step-by-step scenarios that show how ANE's tools work together.
 1. Open **[[Live Search]]**.
 2. Search term: `Thumbs.db` · Depth: unlimited.
 3. Click **Select All** once results load.
-4. Press **Delete** (or the Delete key) and confirm — they go to the Recycle Bin.
+4. Press **Delete** (or the Delete key) and confirm, they go to the Recycle Bin.
 
 ## 10. List everything in a folder tree
 

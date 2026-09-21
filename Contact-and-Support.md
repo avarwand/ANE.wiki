@@ -21,7 +21,7 @@ To help us fix issues quickly, please include:
 
 ## Requesting a feature
 
-Suggestions and improvement ideas are welcome by email. Please describe what you are trying to achieve, not just the feature — it often helps us find the best solution.
+Suggestions and improvement ideas are welcome by email. Please describe what you are trying to achieve, not just the feature, it often helps us find the best solution.
 
 ## Contributing
 

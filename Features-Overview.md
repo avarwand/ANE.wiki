@@ -5,7 +5,7 @@ ANE brings four everyday file tasks into one window. This page is a tour of ever
 ## The four tools
 
 ### Batch Renaming
-Rename large numbers of files and folders at once — add, remove, or replace text; match by keyword; filter by file type; and reach as deep into subfolders as you like. A full preview and automatic conflict handling keep it safe.
+Rename large numbers of files and folders at once, add, remove, or replace text; match by keyword; filter by file type; and reach as deep into subfolders as you like. A full preview and automatic conflict handling keep it safe.
 → **[[Batch Renaming]]**
 
 ### Live Search
@@ -13,11 +13,11 @@ A standalone window that searches any folder for files, folders, or both, in the
 → **[[Live Search]]**
 
 ### Selection File Edit
-Collect files scattered across many subfolders into one destination — flattened, structure-only, or both — with a name-conflict list shown before anything happens.
+Collect files scattered across many subfolders into one destination, flattened, structure-only, or both, with a name-conflict list shown before anything happens.
 → **[[Selection File Edit]]**
 
 ### Batch Data Generator
-Create dummy files of any size, or empty folders, in bulk — with name patterns, date sequences, and a choice of sparse or fully-allocated files.
+Create dummy files of any size, or empty folders, in bulk, with name patterns, date sequences, and a choice of sparse or fully-allocated files.
 → **[[Batch Data Generator]]**
 
 ## Feature summary
@@ -48,6 +48,6 @@ A few things work the same way across ANE:
 
 ## See also
 
-- **[[Name Patterns Reference]]** — the building blocks for generated names.
-- **[[Examples and Use Cases]]** — putting the features together.
-- **[[Warnings and Safety]]** — important behaviours before large jobs.
+- **[[Name Patterns Reference]]**: the building blocks for generated names.
+- **[[Examples and Use Cases]]**: putting the features together.
+- **[[Warnings and Safety]]**: important behaviours before large jobs.

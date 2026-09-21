@@ -5,7 +5,7 @@ ANE is a Windows application designed to be light and self-contained.
 | Requirement | Details |
 |---|---|
 | **Operating system** | Windows 10 (64-bit) or Windows 11 (64-bit). |
-| **Prerequisites** | None. ANE runs as a self-contained application — nothing extra needs to be installed. |
+| **Prerequisites** | None. ANE runs as a self-contained application, nothing extra needs to be installed. |
 | **RAM** | 512 MB free minimum; 1 GB or more recommended for very large directories. |
 | **Disk space** | A few megabytes for the application itself. |
 | **Screen resolution** | 1024 × 768 minimum; 1280 × 720 or higher recommended. |

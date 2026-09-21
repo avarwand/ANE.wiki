@@ -19,7 +19,7 @@ A classic use: you have one parent folder with dozens of subfolders, each holdin
 | Mode | Result |
 |---|---|
 | **Files only** | Every file is placed flat, next to each other, in the destination. The folder structure is discarded. |
-| **Folders only** | Only the folder structure is recreated in the destination — no files. |
+| **Folders only** | Only the folder structure is recreated in the destination, no files. |
 | **Both** | Files and folders together, keeping the original structure. |
 
 ## Levels (depth)
@@ -39,7 +39,7 @@ Enter a word to include only items whose name contains it. In *Both* mode, the p
 
 ## Name conflicts
 
-Before anything is moved or copied, ANE lists every **name conflict** — files whose name already exists in the destination, or several source files that share one name (which would collide when flattened). You then choose how each is handled:
+Before anything is moved or copied, ANE lists every **name conflict**, files whose name already exists in the destination, or several source files that share one name (which would collide when flattened). You then choose how each is handled:
 
 | Choice | Behaviour |
 |---|---|
@@ -55,10 +55,10 @@ When moving files, you can optionally have ANE **delete subfolders that became e
 
 ## Scan preview
 
-**Scan** reports how many items would be affected and their total size, plus the active filter — all without changing anything. It is the safe way to check scope before you start.
+**Scan** reports how many items would be affected and their total size, plus the active filter, all without changing anything. It is the safe way to check scope before you start.
 
 ## See also
 
-- **[[Live Search]]** — for finding individual items rather than bulk collecting.
-- **[[Examples and Use Cases]]** — collecting every invoice into one folder.
-- **[[Warnings and Safety]]** — conflict handling and the Stop button.
+- **[[Live Search]]**: for finding individual items rather than bulk collecting.
+- **[[Examples and Use Cases]]**: collecting every invoice into one folder.
+- **[[Warnings and Safety]]**: conflict handling and the Stop button.

@@ -46,14 +46,14 @@ You can mix tokens with ordinary text and with each other:
 
 ## The `{word:…}` token explained
 
-`{word:red|blue|green}` does **not** create only three items — it **cycles** through the list. For ten items you would get `red, blue, green, red, blue, …`. Because identical names get a numeric suffix automatically, combine it with a counter for clean results, e.g. `{word:red|blue|green}_{n:000}`.
+`{word:red|blue|green}` does **not** create only three items, it **cycles** through the list. For ten items you would get `red, blue, green, red, blue, …`. Because identical names get a numeric suffix automatically, combine it with a counter for clean results, e.g. `{word:red|blue|green}_{n:000}`.
 
 ## Date sequences vs. `{date}`
 
 - On its own, `{date}` uses **today's** date for every item (so all items share the same date, then get numeric suffixes).
-- With **Date sequence** turned on, `{date}` counts **up one item per date** across the range you set — this is how you generate, say, one file for each day from `11.01.2026` to `20.09.2026`.
+- With **Date sequence** turned on, `{date}` counts **up one item per date** across the range you set, this is how you generate, say, one file for each day from `11.01.2026` to `20.09.2026`.
 
 ## See also
 
-- **[[Batch Data Generator]]** — where these patterns are used.
-- **[[Examples and Use Cases]]** — pattern examples in context.
+- **[[Batch Data Generator]]**: where these patterns are used.
+- **[[Examples and Use Cases]]**: pattern examples in context.

@@ -4,7 +4,7 @@ A summary of what changed in each release of ANE. For downloads, see the **[Rele
 
 ## Version 2.1
 
-- **New: [[Batch Data Generator]]** — create dummy files of any size, or empty folders, in bulk, with:
+- **New: [[Batch Data Generator]]** creates dummy files of any size, or empty folders, in bulk, with:
   - fixed or random size in KB / MB / GB / TB;
   - Sparse (minimal disk usage) or Fully Allocated (real space);
   - customized name patterns, ready-made presets, and date sequences;
@@ -16,7 +16,7 @@ A summary of what changed in each release of ANE. For downloads, see the **[Rele
 
 ## Version 1.9
 
-- **New: [[Selection File Edit]]** — collect files from an entire folder tree into one destination, with Files-only / Folders-only / Both modes, level control, a word filter, and a name-conflict list.
+- **New: [[Selection File Edit]]** collects files from an entire folder tree into one destination, with Files-only / Folders-only / Both modes, level control, a word filter, and a name-conflict list.
 - **[[Live Search]]:** added the **Find in results** bar to filter found items live by name, type, or format.
 - Cleaner Preview button label.
 

@@ -4,11 +4,11 @@ Batch renaming is the heart of ANE. It lets you change the names of many files a
 
 ## The workflow
 
-1. **Select a target folder** — click Browse (or paste a path).
-2. **Choose an operation** — Add, Remove, or Replace.
-3. **Choose a target type** — Files only, Folders only, or Both.
+1. **Select a target folder**: click Browse (or paste a path).
+2. **Choose an operation**: Add, Remove, or Replace.
+3. **Choose a target type**: Files only, Folders only, or Both.
 4. **Enter the text** for the operation.
-5. **Optionally set filters** — keyword, file format, case sensitivity, subfolder depth.
+5. **Optionally set filters**: keyword, file format, case sensitivity, subfolder depth.
 6. **Preview** the result.
 7. **Rename** and confirm.
 8. **Review** the results grid.
@@ -23,9 +23,9 @@ Batch renaming is the heart of ANE. It lets you change the names of many files a
 
 ## Target type
 
-- **Files only** — only files in the target folder.
-- **Folders only** — only subfolders.
-- **Both** — files and folders together.
+- **Files only**: only files in the target folder.
+- **Folders only**: only subfolders.
+- **Both**: files and folders together.
 
 ## Filters
 
@@ -39,7 +39,7 @@ Choose a file extension (for example `.mp3`) to limit the operation to that file
 When enabled, `Draft` and `draft` are treated as different words. When disabled, matching ignores capitalisation.
 
 ### Include subfolders
-Check **Include Subfolders** to rename items in subfolders too. A depth selector appears, filled automatically from the folder structure — choose 1, 2, … N levels, or unlimited. The depth scan runs in the background.
+Check **Include Subfolders** to rename items in subfolders too. A depth selector appears, filled automatically from the folder structure, choose 1, 2, … N levels, or unlimited. The depth scan runs in the background.
 
 > **Safety behaviour:** whenever you change the target path, *Include Subfolders* is automatically unchecked. This prevents an accidental deep rename on a path you have not reviewed yet.
 
@@ -47,7 +47,7 @@ Check **Include Subfolders** to rename items in subfolders too. A depth selector
 
 Click **Preview** at any time before renaming. ANE scans matching items in the background and shows them a page at a time. Each row shows the number, full path, type, current name, and new name. Double-click a row to open that item in Windows Explorer.
 
-> Files with no extension may appear in the preview. This is expected — only items whose names actually match your settings are renamed. See **[[Warnings and Safety]]**.
+> Files with no extension may appear in the preview. This is expected, only items whose names actually match your settings are renamed. See **[[Warnings and Safety]]**.
 
 ## Running the rename
 
@@ -55,7 +55,7 @@ Click **Rename**, then confirm. ANE works in the background; watch the progress 
 
 ## Handling files without extensions
 
-Some files — from other operating systems, developer tools, or certain databases — have no extension. ANE handles them correctly: they may appear in the preview, but they are renamed only if their name genuinely matches your criteria.
+Some files, from other operating systems, developer tools, or certain databases, have no extension. ANE handles them correctly: they may appear in the preview, but they are renamed only if their name genuinely matches your criteria.
 
 ## Duplicate names
 
@@ -67,6 +67,6 @@ Click **Export Results** to save the results grid as a CSV file, which opens in 
 
 ## See also
 
-- **[[Examples and Use Cases]]** — renaming scenarios.
-- **[[Warnings and Safety]]** — preview behaviour and edge cases.
-- **[[FAQ]]** — undo, conflicts, network drives, and more.
+- **[[Examples and Use Cases]]**: renaming scenarios.
+- **[[Warnings and Safety]]**: preview behaviour and edge cases.
+- **[[FAQ]]**: undo, conflicts, network drives, and more.
