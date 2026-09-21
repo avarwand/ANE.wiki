@@ -1,8 +1,8 @@
 <div align="center">
 
-# Avarwand Name Editor (ANE)
+# ANE 2.1
 
-**A powerful, modern GUI tool for batch-editing file and folder names — and for collecting, moving, and generating files and folders across whole folder trees.**
+**A powerful, modern GUI tool for batch-editing file and folder names, and for collecting, moving, and generating files and folders across whole folder trees.**
 
 _No command line · No risk · Full control_
 
@@ -18,12 +18,12 @@ If you are new here, start with **[[Getting Started]]**. If you are looking for 
 
 ANE is a lightweight desktop application for Windows that brings four everyday file tasks into one clean, dark-mode window:
 
-- **Rename** files and folders in bulk — add, remove, or replace text with full control.
+- **Rename** files and folders in bulk, add, remove, or replace text with full control.
 - **Search** any folder or drive for files and folders, then act on the results.
 - **Collect** files scattered across many subfolders into a single destination.
 - **Generate** dummy files and folders in bulk for testing, placeholders, or benchmarks.
 
-Everything is fully graphical — no scripting, no command line, no technical knowledge required.
+Everything is fully graphical, no scripting, no command line, no technical knowledge required.
 
 ## Quick links
 
