@@ -6,8 +6,8 @@ For support, feature requests, bug reports, or general questions, use any of the
 |---|---|
 | **Email** | [avarwand@yahoo.com](mailto:avarwand@yahoo.com) |
 | **GitHub** | [github.com/avarwand](https://github.com/avarwand/) |
-| **Releases** | [Download the latest version](https://github.com/avarwand/ANE/releases) |
-| **YouTube** | [Tutorial and demo](https://www.youtube.com/@avarwands) |
+| **Releases** | [Download the latest version](https://github.com/avarwand/ANE/releases/tag/ane) |
+| **YouTube** | [Tutorial and demo](https://www.youtube.com/watch?v=NZRa0FDwxQw&t=4s) |
 
 ## Reporting a bug
 
