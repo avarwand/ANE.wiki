@@ -9,6 +9,12 @@ ANE comes in two editions, both contain the same application, so pick whichever 
 
 Download either edition from the **[Releases page](https://github.com/avarwand/ANE/releases/tag/ane)**. For full details, including the SmartScreen notice you may see the first time, read the **[[Installation Guide]]**.
 
+Or, as a faster command-line solution, you can also get ANE via WinGet:
+```powershell
+winget install Avarwand.ANE
+```
+> _Note: the WinGet package is currently at version 1.9. For the latest 2.1 build, download it from the Releases below._
+
 ## 2. Open ANE
 
 - **Portable:** double-click the program file, it opens immediately.
