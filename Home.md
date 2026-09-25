@@ -1,12 +1,12 @@
 <div align="center">
 
 # ANE 2.1
-
-**A powerful, modern GUI tool for batch-editing file and folder names, and for collecting, moving, and generating files and folders across whole folder trees.**
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.ANE?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.ANE)
 
 _No command line · No risk · Full control_
 
 </div>
+**A powerful, modern GUI tool for batch-editing file and folder names, and for collecting, moving, and generating files and folders across whole folder trees.**
 
 ---
 
