@@ -1,5 +1,3 @@
-# Batch Renaming
-
 Batch renaming is the heart of ANE. It lets you change the names of many files and folders at once, with full control and a safe preview.
 
 ## The workflow 

@@ -1,5 +1,3 @@
-# Name Patterns Reference
-
 When you choose **Customized name** in the **[[Batch Data Generator]]**, you can build names from patterns. A pattern is ordinary text with one or more tokens in curly braces that ANE fills in for each item.
 
 ## Tokens

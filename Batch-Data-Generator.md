@@ -1,5 +1,3 @@
-# Batch Data Generator
-
 The Batch Data Generator creates files or folders in bulk. It is useful for testing, placeholders, benchmarks, or filling out a template folder structure. Open it from the **Batch Data Generator** button in the main toolbar.
 
 ## Output type

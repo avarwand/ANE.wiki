@@ -1,5 +1,3 @@
-# System Requirements
-
 ANE is a Windows application designed to be light and self-contained.
 
 | Requirement | Details |

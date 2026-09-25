@@ -1,5 +1,3 @@
-# Live Search
-
 Live Search is a standalone window for finding files and folders quickly, then acting on them. Open it from the **Live Search** button in the main toolbar.
 
 ## Running a search

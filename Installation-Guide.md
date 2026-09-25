@@ -1,5 +1,3 @@
-# Installation Guide
-
 ANE is offered in two editions. Both contain exactly the same application, the only difference is how they are delivered.
 
 | Edition | Description | Best for |

@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common issues and how to resolve them. If your problem is not here, see the **[[FAQ]]** or reach out via **[[Contact and Support]]**.
 
 ## The application will not start

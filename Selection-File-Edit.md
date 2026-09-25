@@ -1,5 +1,3 @@
-# Selection File Edit
-
 Selection File Edit gathers files that are scattered across many subfolders and brings them together into a single destination. Open it from the **Selection File Edit** button in the main toolbar.
 
 A classic use: you have one parent folder with dozens of subfolders, each holding a few files, and you want all those files side by side in one place.

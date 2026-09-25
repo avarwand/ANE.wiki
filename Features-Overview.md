@@ -1,5 +1,3 @@
-# Features Overview
-
 ANE brings four everyday file tasks into one window. This page is a tour of everything it can do; each area has its own detailed page linked below.
 
 ## The four tools

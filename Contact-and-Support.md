@@ -1,5 +1,3 @@
-# Contact and Support
-
 For support, feature requests, bug reports, or general questions, use any of the channels below.
 
 | Channel | Details |

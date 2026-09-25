@@ -1,5 +1,3 @@
-# Examples and Use Cases
-
 Practical, step-by-step scenarios that show how ANE's tools work together.
 
 ## 1. Remove a common prefix from photos

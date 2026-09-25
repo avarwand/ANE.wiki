@@ -1,5 +1,3 @@
-# Warnings and Safety
-
 ANE is designed to be safe, but it does change files and folders directly on your system. This page explains the important behaviours to understand before running large jobs.
 
 > **Always back up critical data before running large operations on important directories.** Every precaution is taken, but a backup is your safety net.

@@ -1,5 +1,3 @@
-# Version History
-
 A summary of what changed in each release of ANE. For downloads, see the **[Releases page](https://github.com/avarwand/ANE/releases/tag/ane)**.
 
 ## Version 2.1
