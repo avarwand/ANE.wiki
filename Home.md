@@ -6,6 +6,7 @@
 _No command line · No risk · Full control_
 
 </div>
+
 **A powerful, modern GUI tool for batch-editing file and folder names, and for collecting, moving, and generating files and folders across whole folder trees.**
 
 ---
