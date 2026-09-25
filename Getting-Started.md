@@ -13,7 +13,7 @@ Or, as a faster command-line solution, you can also get ANE via WinGet:
 ```powershell
 winget install Avarwand.ANE
 ```
-> _Note: the WinGet package is currently at version 1.9. For the latest 2.1 build, download it from the Releases below._
+> _Note: the WinGet package is currently at version 1.9. For the latest 2.1 build, download it from the Releases page._
 
 ## 2. Open ANE
 
